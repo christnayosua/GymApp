@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Dark Background -->
+  <rect width="512" height="512" rx="100" fill="#07080c"/>
+  <!-- Subtle Neon Glow Circle -->
+  <circle cx="256" cy="256" r="160" fill="none" stroke="#bfff00" stroke-width="6" stroke-opacity="0.1"/>
+  <circle cx="256" cy="256" r="140" fill="none" stroke="#bfff00" stroke-width="2" stroke-opacity="0.15" stroke-dasharray="8 8"/>
+  
+  <!-- Dumbbell Icon Design -->
+  <g transform="translate(136, 136) scale(0.47)" stroke="#bfff00" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- Barbell Shaft -->
+    <line x1="80" y1="432" x2="432" y2="80" stroke-width="28"/>
+    
+    <!-- Weight Plates - Left Bottom Side -->
+    <rect x="50" y="320" width="110" height="110" rx="20" transform="rotate(-45 105 375)" fill="#121420" stroke-width="24"/>
+    <rect x="20" y="350" width="110" height="110" rx="20" transform="rotate(-45 75 405)" fill="#07080c" stroke-width="16" opacity="0.8"/>
+    
+    <!-- Weight Plates - Right Top Side -->
+    <rect x="352" y="82" width="110" height="110" rx="20" transform="rotate(-45 407 137)" fill="#121420" stroke-width="24"/>
+    <rect x="382" y="52" width="110" height="110" rx="20" transform="rotate(-45 437 107)" fill="#07080c" stroke-width="16" opacity="0.8"/>
+    
+    <!-- Squeeze Collars -->
+    <line x1="140" y1="372" x2="172" y2="340" stroke-width="28"/>
+    <line x1="340" y1="172" x2="372" y2="140" stroke-width="28"/>
+  </g>
+</svg>

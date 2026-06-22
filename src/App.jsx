@@ -377,7 +377,7 @@ export default function App() {
     };
 
     return (
-        <div className="min-h-screen bg-[#07080c] text-white flex flex-col lg:flex-row pb-16 lg:pb-0">
+        <div className="min-h-screen bg-[#07080c] text-white flex flex-col lg:flex-row">
             {/* Sidebar Navigation */}
             <Navbar 
                 currentTab={currentTab} 
@@ -387,7 +387,7 @@ export default function App() {
             />
 
             {/* Main Content Pane */}
-            <main className="flex-grow p-4 lg:p-10 max-w-7xl mx-auto w-full space-y-6 overflow-y-auto">
+            <main className="flex-grow p-4 pb-24 lg:p-10 max-w-7xl mx-auto w-full space-y-6 overflow-y-auto">
                 {/* Header Area */}
                 <header className="flex justify-between items-center gap-4">
                     <h1 className="text-xl lg:text-3xl font-extrabold tracking-tight">
